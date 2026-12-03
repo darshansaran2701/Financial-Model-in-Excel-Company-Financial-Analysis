@@ -61,9 +61,9 @@ Required Revenue       = Total Operating Expenses + Target Profit
 
 | Metric | Value |
 |---|---|
-| Monthly revenue | ₹1,50,00,00,000 |
+| Monthly revenue | ₹1,50,00,00.000 |
 | Total operating expenses | ₹4,30,000 |
-| Net profit | ₹1,49,95,70,000 |
+| Net profit | ₹1,49,95,70.000 |
 | Revenue required for ₹50,000 profit | ₹4,80,000 |
 
 > ⚠️ With a ₹10,00,000 average bill value, the business is already far above the ₹50,000 profit target, so the Goal Seek result is *below* current sales. If your bill value changes, edit it in the **Assumptions** sheet and everything recalculates.
