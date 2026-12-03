@@ -6,10 +6,6 @@ A formula-driven Excel financial model for a real local business, built as part 
 .
 ├── DSA_Financial_Model.xlsx     # Main workbook (all formulas live)
 ├── README.md                    # You are here
-├── media/
-│   ├── selfie_1.jpg             # Selfie in front of the business
-│   ├── selfie_2.jpg             # Selfie in front of the business
-│   └── owner_interview.mp4      # Interview video with the owner
 └── docs/
     └── business_summary.pdf     # One-page business summary
 
